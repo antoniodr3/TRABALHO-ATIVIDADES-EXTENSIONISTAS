@@ -1,0 +1,19 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+    <h2>Login</h2>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+
+        <p>{{ form.email.label }}<br>{{ form.email(size=40) }}</p>
+        <p>{{ form.senha.label }}<br>{{ form.senha(size=40) }}</p>
+        <p>{{ form.submit() }}</p>
+    </form>
+</body>
+</html>

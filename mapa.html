@@ -1,15 +1,24 @@
+
+
+
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
+    <meta charset="UTF-8">
     <title>Mapa de Impacto</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
     <style>
-        #map { height: 400px; }
+        #map { height: 400px; margin: 20px; }
     </style>
 </head>
 <body>
-    <h2>Áreas de atuação</h2>
-    <div id="map"></div>
+    <header>
+        <h1>Áreas de Atuação</h1>
+    </header>
+    <section>
+        <div id="map"></div>
+    </section>
     <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
     <script>
         var map = L.map('map').setView([-20.784, -51.719], 10);

@@ -1,0 +1,21 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cadastro</title>
+</head>
+<body>
+    <h2>Cadastro de Usuário</h2>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+
+        <p>{{ form.nome.label }}<br>{{ form.nome(size=40) }}</p>
+        <p>{{ form.email.label }}<br>{{ form.email(size=40) }}</p>
+        <p>{{ form.perfil.label }}<br>{{ form.perfil() }}</p>
+        <p>{{ form.senha.label }}<br>{{ form.senha(size=40) }}</p>
+        <p>{{ form.submit() }}</p>
+    </form>
+</body>
+</html>
